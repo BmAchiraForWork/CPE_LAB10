@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: อชิระ มั่นสัตย์รักสกุล
+# STUDENT ID: 690610737
